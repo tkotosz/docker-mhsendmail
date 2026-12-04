@@ -1,5 +1,11 @@
 # docker-mhsendmail
 
+> **No longer maintained.** mhsendmail and MailHog are no longer developed.
+> Use [Mailpit](https://github.com/axllent/mailpit) instead: its built-in `mailpit sendmail` command replaces mhsendmail,
+> and reads the SMTP address from the `MP_SENDMAIL_SMTP_ADDR` environment variable (or the `-S host:port` flag),
+> so no wrapper is needed. See the [Mailpit sendmail docs](https://mailpit.axllent.org/docs/install/sendmail/).
+> The Docker image stays available on Docker Hub for existing builds.
+
 [Docker image](https://hub.docker.com/repository/docker/tkotosz/mhsendmail) for [mhsendmail](https://github.com/mailhog/mhsendmail).
 
 ## Run it directly
